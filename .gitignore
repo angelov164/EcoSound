@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.wav
+!demo/trail.wav
+*.csv
+!demo/counts.csv
